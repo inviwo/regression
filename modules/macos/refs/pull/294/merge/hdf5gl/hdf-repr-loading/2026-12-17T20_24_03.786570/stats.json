@@ -1,0 +1,242 @@
+[
+    {
+        "name": "Time-loadSameDim-VolumeHDF:False-QtUpdate:False",
+        "quantity": "time",
+        "unit": "s",
+        "value": 0.01272128620184958
+    },
+    {
+        "name": "RAM-Used-loadSameDim-VolumeHDF:False-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 140625000
+    },
+    {
+        "name": "GL-Used-loadSameDim-VolumeHDF:False-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 140625000
+    },
+    {
+        "name": "RAM-Curr-loadSameDim-VolumeHDF:False-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Curr-loadSameDim-VolumeHDF:False-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": -7812500
+    },
+    {
+        "name": "Time-loadSameDim-VolumeHDF:True-QtUpdate:False",
+        "quantity": "time",
+        "unit": "s",
+        "value": 0.008847119193524123
+    },
+    {
+        "name": "RAM-Used-loadSameDim-VolumeHDF:True-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Used-loadSameDim-VolumeHDF:True-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 140625000
+    },
+    {
+        "name": "RAM-Curr-loadSameDim-VolumeHDF:True-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Curr-loadSameDim-VolumeHDF:True-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": -7812500
+    },
+    {
+        "name": "Time-loadSameDim-VolumeHDF:False-QtUpdate:True",
+        "quantity": "time",
+        "unit": "s",
+        "value": 0.044498695200309156
+    },
+    {
+        "name": "RAM-Used-loadSameDim-VolumeHDF:False-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 31250000
+    },
+    {
+        "name": "GL-Used-loadSameDim-VolumeHDF:False-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 31250000
+    },
+    {
+        "name": "RAM-Curr-loadSameDim-VolumeHDF:False-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Curr-loadSameDim-VolumeHDF:False-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": -7812500
+    },
+    {
+        "name": "Time-loadSameDim-VolumeHDF:True-QtUpdate:True",
+        "quantity": "time",
+        "unit": "s",
+        "value": 0.03648142470046878
+    },
+    {
+        "name": "RAM-Used-loadSameDim-VolumeHDF:True-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Used-loadSameDim-VolumeHDF:True-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 31250000
+    },
+    {
+        "name": "RAM-Curr-loadSameDim-VolumeHDF:True-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Curr-loadSameDim-VolumeHDF:True-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": -7812500
+    },
+    {
+        "name": "Time-loadNewDims-VolumeHDF:False-QtUpdate:False",
+        "quantity": "time",
+        "unit": "s",
+        "value": 0.015495781903155148
+    },
+    {
+        "name": "RAM-Used-loadNewDims-VolumeHDF:False-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 150625000
+    },
+    {
+        "name": "GL-Used-loadNewDims-VolumeHDF:False-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 150625000
+    },
+    {
+        "name": "RAM-Curr-loadNewDims-VolumeHDF:False-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Curr-loadNewDims-VolumeHDF:False-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": -7812500
+    },
+    {
+        "name": "Time-loadNewDims-VolumeHDF:True-QtUpdate:False",
+        "quantity": "time",
+        "unit": "s",
+        "value": 0.012945054518058895
+    },
+    {
+        "name": "RAM-Used-loadNewDims-VolumeHDF:True-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Used-loadNewDims-VolumeHDF:True-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 150625000
+    },
+    {
+        "name": "RAM-Curr-loadNewDims-VolumeHDF:True-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Curr-loadNewDims-VolumeHDF:True-QtUpdate:False",
+        "quantity": "count",
+        "unit": "",
+        "value": -7812500
+    },
+    {
+        "name": "Time-loadNewDims-VolumeHDF:False-QtUpdate:True",
+        "quantity": "time",
+        "unit": "s",
+        "value": 0.047556613106280565
+    },
+    {
+        "name": "RAM-Used-loadNewDims-VolumeHDF:False-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 150625000
+    },
+    {
+        "name": "GL-Used-loadNewDims-VolumeHDF:False-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 150625000
+    },
+    {
+        "name": "RAM-Curr-loadNewDims-VolumeHDF:False-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Curr-loadNewDims-VolumeHDF:False-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": -67875000
+    },
+    {
+        "name": "Time-loadNewDims-VolumeHDF:True-QtUpdate:True",
+        "quantity": "time",
+        "unit": "s",
+        "value": 0.050693164789117874
+    },
+    {
+        "name": "RAM-Used-loadNewDims-VolumeHDF:True-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Used-loadNewDims-VolumeHDF:True-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 142875000
+    },
+    {
+        "name": "RAM-Curr-loadNewDims-VolumeHDF:True-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": 0
+    },
+    {
+        "name": "GL-Curr-loadNewDims-VolumeHDF:True-QtUpdate:True",
+        "quantity": "count",
+        "unit": "",
+        "value": -67625000
+    }
+]
